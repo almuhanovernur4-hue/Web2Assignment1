@@ -1,0 +1,11 @@
+{
+  "name": "pulselog",
+  "version": "1.0.0",
+  "description": "PulseLog - personal all-in-one web journal (Assignment 1: Node.js built-in modules only)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "[Your Full Name]",
+  "license": "ISC"
+}
