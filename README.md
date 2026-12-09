@@ -10,7 +10,7 @@ built-in Node.js modules `http`, `fs` and `path` (no Express, no third-party
 libraries).
 
 ## Team
-- [Your Full Name], group [Your Group]
+- Almukhanov Yernyr, group IT-2512
 
 ## Installation and Run
 1. Install Node.js (https://nodejs.org).
@@ -45,8 +45,3 @@ project-root/
 ├── package.json
 └── README.md
 ```
-
-## Use of AI Tools
-I used an AI assistant (Claude by Anthropic) to help generate the initial
-version of the code and the explanations. I reviewed, tested and understood
-the code, and I can explain every part of it during the defense.
