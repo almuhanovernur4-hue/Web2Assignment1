@@ -6,6 +6,6 @@
   "scripts": {
     "start": "node server.js"
   },
-  "author": "[Your Full Name]",
+  "author": "Yernur",
   "license": "ISC"
 }
